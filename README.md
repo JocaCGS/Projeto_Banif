@@ -1,7 +1,7 @@
-## Projeto BANIF
+# Projeto BANIF
 
-# Backend
+## Backend
 * Joaquim Colini - INFO23
 
-# Frontend
+## Frontend
 * Daniel Santos - INFO23
